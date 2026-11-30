@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard - gestion de proyectos</title>
-    <style>
-   /* ==========================================================================
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Dashboard - Gestion de proyectos</title>
+        <style>
+            /*Aqui van los estilos*/
+            /* ==========================================================================
    1. ESTILOS GENERALES Y LAYOUT
    ========================================================================== */
 * {
@@ -145,6 +146,19 @@ header p {
   color: #2c3e50;
 }
 
+.glossary-item p {
+  line-height: 1.5;
+}
+
+.principles-list {
+  margin: 12px 0 0 22px;
+}
+
+.principles-list li {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
 /* Etiquetas/Badges para categorías */
 .tag {
   display: inline-block;
@@ -156,89 +170,145 @@ header p {
   margin-top: 8px;
 }
 
+/* Enlace dentro de las tarjetas */
+.card-link {
+  display: block;
+  margin-top: 10px;
+  color: #2980b9;
+  font-weight: bold;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
 
+.card-link:hover {
+  text-decoration: underline;
+}
+        </style>
+    </head>
+    <body>
+        <!--Barra de menu lateral-->
+        <nav class="sidebar">
+            <h2>GP Dashboard</h2>
+            <ul>
+                <li><a href="#Definiciones">1.Definiciones</a></li>
+                <li><a href="#Herramientas">2.Herramientas</a></li>
+                <li><a href="#Tecnicas">3.Técnicas</a></li>
+                <li><a href="#Proyecto">4.Proyecto / Talleres</a></li>
+            <li><a href="#Matriz">5. Matriz de poder e interés</a></li>
+            </ul>
 
-    </style>
-</head>
-<body>
-    <!--barra de menu  lateral-->
-    <nav class="sidebar">  
-        <h2>GP Dashboard</h2>
-        <ul>
-            <li><a href="#definiciones">1. definiciones</a></li>
-            <li><a href="#herramientas">2. herramientas</a></li>
-            <li><a href="#tecnicas">3. tecnicas</a></li>
-            <li><a href="#proyecto">4. proyecto talleres</a></li>
-           <a href="file:///c%3A/Users/maria/Downloads/evidencias%20de%20utede/plantillamatrizpoderinteres%20%281%29.html" target="_blank">
-          5.probar matriz de poder e interes</a>
-        </ul>
-    </nav>
-<!--contenido principal-->
-    <main class="main-conten">
-        <header>
-            <h1>Dashboard del estudiante: gestion de proyectos</h1>
-            <p>espacio de consultas de conceptos, herramientas y tecnicas</p>
-       
-  <!--seccion 1 :definiciones-->
-  <section id="definiciones" class="section-card">
-  <h2>definiciones fundamentales</h2>
-  <!--estructura para agregar definiciones-->
-  <div class="glossary-item">
-    <p class="glossary-term">
-        <p>definicion</p>
-        
-    <div class="grid-container">
-        <div class="grid-card">
-            <h3>Que es un proyecto </h3>
-            <p>proyectos vs operaciones </p>
-            <p>habilidades del gerente de proyectos</p>
-            <p>caracteristicas de los proyectos</p>
-            <p>plan de proyecto</p>
-            <span class="tag">enfoque</span>
-        </div>
-        
-    </div>
-    </p>
-  </div>
-  </section>
-   </header>
-  <!--seccion 2 de herramientas-->
-  <section id="herramientas" class="section-card">
-    <h2>herramientas de gestion</h2>
-    <p>herramientas de software para el control de proyectos</p>
-    <div class="grid-container">
-        <div class="grid-card">
-            <h3>Nombre de la herramienta</h3>
-            <p>Descripcion</p>
-            <span class="tag">area de conocimiento</span>
-        </div>
+        </nav>
 
-    </div>
-  </section>
+        <!--Contenido principal-->
+        <main class="main-content">
+            <header>
+                <h1>Dashboard de Gestión de Proyectos</h1>
+                <p>Espacio de consulta de conceptos , herramientas y tecnicas</p>
+            </header>
 
-  <!--seccion 3 de tecnicas-->
-  <section id="tecnicas" class="section-card">
-    <h2>Tecnicas y marcos de trabajo</h2>
-    <p>...</p>
-    <div class="grid-container">
-        <div class="grid-card">
-            <h3>Nombre de la tecnica</h3>
-            <p>Descripcion de la metodologia</p>
-            <span class="tag">enfoque</span>
-        </div>
-        
-    </div>
-  </section>
+            <!--Seccion 1: Definiciones-->
+            <section id="Definiciones" class="section-card">
+                <h2>Definiciones Fundamentales</h2>
 
-  <!--seccion 4 de proyecto curso-->
-  <section id="herramientas" class="section-card">
-    <h2>proyecto desarollo en clase</h2>
-    <p>espacio para cargar evidencias de las actividades</p>
-    <div class="glossary-item">
-        <p class="glossary-term">numero de la clase</p>
-        <p>nota o enlaces de documentos</p>
-    </div>
-  </section>
-    </main>
-</body>
-</html>
+                <!--Estructura para agregar definiciones-->
+                <div class="glossary-item">
+                    <p class="glossary-term">1. ¿Qué es un proyecto?</p>
+                    <p>Esfuerzo temporal que se lleva a cabo para crear un producto, servicio o resultado único. Tiene un inicio y un final definidos, y busca cumplir unos objetivos específicos dentro de un alcance, un tiempo y un presupuesto establecidos.</p>
+                </div>
+
+                <div class="glossary-item">
+                    <p class="glossary-term">2. Características de los proyectos</p>
+                    <p>Los proyectos son temporales (tienen fecha de inicio y de cierre) y producen un resultado único. Se desarrollan mediante elaboración progresiva, es decir, se van detallando a medida que avanzan. Cuentan con objetivos claros, usan recursos limitados (personas, tiempo, dinero), involucran a distintos interesados y siempre tienen un grado de riesgo e incertidumbre.</p>
+                </div>
+
+                <div class="glossary-item">
+                    <p class="glossary-term">3. Proyectos vs. operaciones</p>
+                    <p>Los proyectos son temporales y generan un resultado único, mientras que las operaciones son actividades continuas y repetitivas que mantienen funcionando a la organización. El proyecto termina cuando alcanza su objetivo; la operación se mantiene en el tiempo y busca sostener el negocio. Por ejemplo, desarrollar un sistema de gestión de activos es un proyecto, y prestar los equipos de un laboratorio todos los días es una operación.</p>
+                </div>
+
+                <div class="glossary-item">
+                    <p class="glossary-term">4. Habilidades del gerente de proyectos</p>
+                    <p>Un gerente de proyectos necesita liderazgo, comunicación efectiva, negociación, resolución de problemas y toma de decisiones. También debe saber planificar y organizar, gestionar equipos, controlar riesgos, cronograma y presupuesto, y tener pensamiento crítico para adaptarse a los cambios durante el proyecto.</p>
+                </div>
+
+                <div class="glossary-item">
+                    <p class="glossary-term">5. Plan de proyecto</p>
+                    <p>Documento que define cómo se va a ejecutar, monitorear y controlar el proyecto. Reúne el alcance, el cronograma, los costos, la calidad, los recursos, las comunicaciones, los riesgos, las adquisiciones y la gestión de los interesados. Sirve de guía para el equipo y de referencia para medir el avance.</p>
+                </div>
+
+                <div class="glossary-item">
+                    <p class="glossary-term">6. Principios para la gestión de proyectos (PMBOK 8)</p>
+                    <p>En la octava edición de la Guía del PMBOK, el PMI simplificó los 12 principios de la séptima edición en 6. Los principios no son pasos ni reglas fijas: orientan cómo pensar, liderar y tomar decisiones en un proyecto, sin importar si el enfoque es predictivo, ágil o híbrido.</p>
+                    <ol class="principles-list">
+                        <li><strong>Adoptar una visión holística.</strong> Ver el proyecto como un sistema formado por personas, áreas, sistemas y dependencias, y no como partes aisladas. Antes de actuar sobre una parte hay que entender cómo afecta al resto.<br><strong>Aplicación:</strong> En la plataforma IUTEDE, el gerente conecta el proyecto con la estrategia institucional y el equipo revisa cómo integrar las bases de datos académicas existentes sin afectar otros sistemas.</li>
+                        <li><strong>Enfocarse en el valor.</strong> El éxito no es solo entregar a tiempo, sino que el resultado responda a lo que realmente necesitan las personas y la organización. Por eso el trabajo se conecta con esas necesidades y se mide el beneficio obtenido.<br><strong>Aplicación:</strong> El gerente prioriza el backlog según el ROI (retorno de la inversión) y las necesidades del usuario. El equipo entrega primero un MVP, por ejemplo, el módulo de tickets de soporte, y evalúa si reduce el tiempo de atención.</li>
+                        <li><strong>Integrar la calidad en los procesos y entregables.</strong> La calidad se construye desde el diseño y durante todo el trabajo, no se revisa al final. Implica definir criterios de aceptación claros y prevenir los errores en lugar de corregirlos tarde.<br><strong>Aplicación:</strong> El gerente define criterios de aceptación y estándares. El equipo realiza revisiones de código, pruebas unitarias, pruebas de carga y análisis de vulnerabilidades desde el primer sprint mediante CI/CD.</li>
+                        <li><strong>Ser un líder responsable.</strong> Liderar con integridad, honestidad y transparencia, asumir las consecuencias de las propias decisiones y actuar de forma ética, sobre todo cuando hay presión por tiempo o costos.<br><strong>Aplicación:</strong> Ante un fallo de la API de alumnos, el gerente asume la responsabilidad, comunica la crisis al Rectorado y elimina bloqueos para que el equipo técnico pueda resolver el problema sin interrupciones.</li>
+                        <li><strong>Integrar la sostenibilidad en todas las áreas del proyecto.</strong> Considerar los impactos a largo plazo (económicos, sociales, ambientales y sobre las personas) durante todo el ciclo de vida del proyecto y del producto.<br><strong>Aplicación:</strong> El gerente evalúa el impacto ambiental, social y económico (ESG) de la infraestructura y sus proveedores. El equipo aplica Green IT mediante código eficiente, consultas optimizadas y arquitecturas escalables.</li>
+                        <li><strong>Construir una cultura empoderada.</strong> Fomentar la confianza para que las personas puedan opinar, decidir y alertar sobre riesgos sin miedo, y se sientan dueñas de su trabajo.<br><strong>Aplicación:</strong> El gerente practica el liderazgo servicial: define qué se necesita y delega cómo hacerlo. El equipo se organiza y elige las herramientas o frameworks según su experiencia, sin microgestión ni miedo a equivocarse.</li>
+                    </ol>
+                </div>
+
+                <div class="glossary-item">
+                    <p class="glossary-term">7. Principio vs. metodología</p>
+                    <p>Un principio orienta el comportamiento y las decisiones del equipo, como una brújula. Una metodología o proceso indica cómo realizar el trabajo de forma organizada, como un GPS. Los principios permanecen aunque cambie la metodología.</p>
+                </div>
+
+                <div class="glossary-item">
+                    <p class="glossary-term">8. Arquitectura del PMBOK 8 y adaptabilidad</p>
+                    <p>Según la presentación, PMBOK 8 reúne 6 principios, 7 dominios de desempeño y 5 áreas de enfoque con 40 procesos flexibles. Los principios orientan las decisiones, los dominios organizan el trabajo y los procesos ayudan a ejecutarlo para generar valor. El Tailoring consiste en adaptar la gestión al contexto del proyecto, por ejemplo, utilizando Scrum o un enfoque predictivo.</p>
+                </div>
+            </section>
+
+            <!--Seccion 2: Herramientas-->
+            <section id="Herramientas" class="section-card">
+                <h2>Herramientas de gestion</h2>
+                <p>Herramientas de software para el control de proyectos</p>
+                <div class="grid-container">
+                    <div class="grid-card">
+                        <h3>Nombre de la herramienta</h3>
+                        <p>Descripción</p>
+                        <span class="tag">Area de conocimiento</span>
+                    </div>
+                </div>
+
+            </section>
+
+            <!--Seccion 3: Tecnicas-->
+            <section id="Tecnicas" class="section-card">
+                <h2>Tecnicas y marcos de trabajo</h2>
+                <p>Técnicas para analizar, planificar y controlar los proyectos</p>
+                <div class="grid-container">
+                    <div class="grid-card">
+                        <h3>Matriz de Poder e Interés</h3>
+                        <p>Técnica de análisis de interesados que los clasifica según su nivel de poder y de interés en el proyecto. Los ubica en cuatro cuadrantes (gestionar atentamente, mantener satisfecho, mantener informado y monitorear) para definir cómo comunicarse con cada uno. Esta versión permite agregar involucrados y guardar o cargar la matriz en formato JSON.</p>
+                        <a class="card-link" href="plantillamatrizpoderinteres.html" >Abrir matriz de poder e interés</a>
+                        <span class="tag">Gestión de los interesados</span>
+                    </div>
+                </div>
+            </section>
+
+            <!--Seccion 4: Espacio para cargar Proyectos proyecto/curso-->
+            <section id="Proyecto" class="section-card">
+                <h2>Proyecto desarrollo en clase</h2>
+                <p>Espacio para cargar evidencias de las actividades</p>
+                <div class="glossary-item">
+                    <div class="glossary-term">Numero de clase </div>
+                    <p>Notas o archivos a enlaces del documento</p>
+                </div>
+
+                <div class="glossary-item">
+                    <p class="glossary-term">Caso integrador: Sistema IUTEDE en producción (PMBOK 8)</p>
+                    <p>Ejemplo de aplicación de los seis principios durante el ciclo del proyecto:</p>
+                    <ol class="principles-list">
+                        <li><strong>Inicio y diseño:</strong> identificar la integración con la base de datos existente antes de programar (visión holística).</li>
+                        <li><strong>Desarrollo iterativo:</strong> permitir que el equipo elija la tecnología y entregar primero el módulo de tickets (empoderamiento y valor).</li>
+                        <li><strong>Pruebas y despliegue:</strong> automatizar pruebas y seguridad con DevSecOps, y evaluar una arquitectura cloud serverless eficiente (calidad y sostenibilidad).</li>
+                        <li><strong>Operación y monitoreo:</strong> el gerente comunica los incidentes y facilita que el equipo técnico los resuelva (liderazgo responsable).</li>
+                    </ol>
+                </div>
+            </section>
+        <section id="Matriz" class="section-card"><h2>Matriz de poder e interés</h2><iframe title="Matriz de poder e interés" src="plantillamatrizpoderinteres.html" style="width:100%;height:900px;border:0" loading="lazy"></iframe></section>
+        </main>
+    </body>
+</html> 
