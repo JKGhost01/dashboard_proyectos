@@ -1,2 +1,3 @@
-# dashboard_proyectos
-Pagina web para al teoria sobre la gestion de proyectos
+# Dashboard de gestión de proyectos
+
+Abrir index.html en el navegador. Para GitHub Pages, seleccionar main y / (root) en Settings > Pages.
