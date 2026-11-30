@@ -5,190 +5,40 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Dashboard - Gestion de proyectos</title>
         <style>
-            /*Aqui van los estilos*/
-            /* ==========================================================================
-   1. ESTILOS GENERALES Y LAYOUT
-   ========================================================================== */
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  background-color: #f4f6f9;
-  color: #333;
-  display: flex;
-  min-height: 100vh;
-}
-
-/* Barra lateral de navegación (Sidebar) */
-.sidebar {
-  width: 240px;
-  background-color: #1a252f;
-  color: #fff;
-  padding: 20px;
-  flex-shrink: 0;
-}
-
-.sidebar h2 {
-  font-size: 1.2rem;
-  margin-bottom: 20px;
-  border-bottom: 2px solid #34495e;
-  padding-bottom: 10px;
-  color: #ecf0f1;
-}
-
-.sidebar ul {
-  list-style: none;
-}
-
-.sidebar li {
-  margin-bottom: 12px;
-}
-
-.sidebar a {
-  color: #bdc3c7;
-  text-decoration: none;
-  font-weight: bold;
-  display: block;
-  padding: 8px 12px;
-  border-radius: 4px;
-  transition: background 0.2s;
-}
-
-.sidebar a:hover {
-  background-color: #34495e;
-  color: #fff;
-}
-
-/* Área principal de contenido */
-.main-content {
-  flex: 1;
-  padding: 30px;
-  overflow-y: auto;
-}
-
-header {
-  margin-bottom: 25px;
-  background-color: #fff;
-  padding: 20px;
-  border-radius: 6px;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-}
-
-header h1 {
-  color: #2c3e50;
-  font-size: 1.8rem;
-  margin-bottom: 5px;
-}
-
-header p {
-  color: #7f8c8d;
-}
-
-/* Tarjetas y Contenedores */
-.section-card {
-  background-color: #fff;
-  padding: 25px;
-  margin-bottom: 25px;
-  border-radius: 6px;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-}
-
-.section-card h2 {
-  color: #2c3e50;
-  margin-bottom: 15px;
-  border-left: 4px solid #3498db;
-  padding-left: 10px;
-}
-
-/* Grid para las Herramientas y Técnicas */
-.grid-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 20px;
-  margin-top: 15px;
-}
-
-.grid-card {
-  border: 1px solid #e0e0e0;
-  border-radius: 6px;
-  padding: 15px;
-  background-color: #fafafa;
-}
-
-.grid-card h3 {
-  color: #2980b9;
-  margin-bottom: 8px;
-}
-
-.grid-card p {
-  font-size: 0.95rem;
-  color: #555;
-  line-height: 1.4;
-}
-
-/* Estilos para Glosario / Definiciones */
-.glossary-item {
-  margin-bottom: 15px;
-  padding-bottom: 10px;
-  border-bottom: 1px dashed #ddd;
-}
-
-.glossary-item:last-child {
-  border-bottom: none;
-}
-
-.glossary-term {
-  font-weight: bold;
-  color: #2c3e50;
-}
-
-.glossary-item p {
-  line-height: 1.5;
-}
-
-.principles-list {
-  margin: 12px 0 0 22px;
-}
-
-.principles-list li {
-  margin-bottom: 10px;
-  line-height: 1.5;
-}
-
-/* Etiquetas/Badges para categorías */
-.tag {
-  display: inline-block;
-  background-color: #e8f4f8;
-  color: #2980b9;
-  font-size: 0.8rem;
-  padding: 3px 8px;
-  border-radius: 4px;
-  margin-top: 8px;
-}
-
-/* Enlace dentro de las tarjetas */
-.card-link {
-  display: block;
-  margin-top: 10px;
-  color: #2980b9;
-  font-weight: bold;
-  font-size: 0.95rem;
-  text-decoration: none;
-}
-
-.card-link:hover {
-  text-decoration: underline;
-}
-        </style>
+:root{--ink:#25352f;--muted:#66736d;--green:#285e4b;--paper:#f5f5ef;--line:#dce2d9;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;display:flex;min-height:100vh}
+.sidebar{width:244px;flex-shrink:0;background:#203b32;color:#fff;padding:32px 18px;position:sticky;top:0;height:100vh;overflow:auto}
+.sidebar h2{font-size:19px;letter-spacing:-.5px;margin:0 10px 24px;padding-bottom:22px;border-bottom:1px solid #496157}
+.sidebar ul{list-style:none;padding:0;margin:0}.sidebar li{margin:5px 0}
+.sidebar a{display:block;color:#d6e3db;text-decoration:none;padding:11px 12px;border-radius:6px;font-size:14px;font-weight:500;line-height:1.45}
+.sidebar a:hover,.sidebar a.active{background:#36594a;color:white}.sidebar a.active{box-shadow:inset 3px 0 #d6b77b}
+.main-content{flex:1;min-width:0;max-width:1500px;padding:36px clamp(20px,4vw,56px)}
+header{padding:0 0 26px;margin-bottom:28px;border-bottom:1px solid #cbd5ca}
+header h1{font-size:clamp(25px,3vw,36px);letter-spacing:-1.2px;line-height:1.2;margin:8px 0 10px;font-weight:700}
+header p{margin:0;color:var(--muted)}.eyebrow{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:var(--green);font-weight:700}
+.section-card{background:white;border:1px solid var(--line);border-radius:12px;padding:clamp(18px,3vw,30px);margin:0 0 24px;box-shadow:0 3px 10px #203b3206;scroll-margin-top:16px}
+.section-card h2{font-size:23px;letter-spacing:-.5px;line-height:1.3;margin:0 0 18px;padding-bottom:12px;border-bottom:2px solid #e5eae3;color:var(--green)}
+.section-card>p{color:var(--muted)}p{margin:8px 0 12px}h3{line-height:1.35}
+.grid-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px;margin:18px 0}
+.grid-card{background:#fafbf8;border:1px solid var(--line);border-radius:9px;padding:20px;min-width:0;border-top:3px solid #83a593}
+.grid-card h3{font-size:17px;color:var(--ink);margin:0 0 12px}.grid-card p{font-size:14px;line-height:1.65;color:#46534c}
+#Principios .grid-card:nth-child(even){border-top-color:#bc9a60}#Dominios .grid-card{border-top-color:#668a9a}
+.glossary-item{padding:15px 0;border-bottom:1px solid #e6eae4}.glossary-item:last-child{border-bottom:0}.glossary-term{font-weight:700;color:var(--green);font-size:16px;margin:0 0 6px}
+.principles-list{padding-left:22px;margin:12px 0}.principles-list li{padding-left:3px;margin-bottom:10px}.principles-list li::marker{color:var(--green);font-weight:700}
+.tag{display:inline-block;background:#e5eee7;color:#315d48;border-radius:4px;padding:3px 9px;font-size:12px;font-weight:600;margin:0 0 8px}
+#Principios .grid-card:nth-child(odd) .tag{background:#f5e5df;color:#923f32}#Principios .grid-card:nth-child(even) .tag{background:#f5ecd8;color:#765719}
+.card-link{display:inline-block;color:var(--green);font-weight:650;text-underline-offset:3px;margin:8px 0}
+iframe{display:block;background:#f8faf7;border-radius:8px;max-width:100%}small{color:var(--muted)}
+a:focus-visible{outline:2px solid #c39c5b;outline-offset:3px}
+@media(max-width:760px){body{display:block}.sidebar{position:relative;width:100%;height:auto;padding:16px}.sidebar h2{margin:0 0 10px;padding:0 0 10px}.sidebar ul{display:flex;flex-wrap:wrap;gap:3px}.sidebar li{margin:0}.sidebar a{font-size:12px;padding:7px 9px}.main-content{padding:20px 14px}.section-card{padding:18px}.grid-container{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
     </head>
     <body>
         <!--Barra de menu lateral-->
         <nav class="sidebar">
-            <h2>GP Dashboard</h2>
+            <h2>Gestión de proyectos</h2>
             <ul>
                 <li><a href="#Definiciones">1.Definiciones</a></li>
                 <li><a href="#Herramientas">2.Herramientas</a></li>
@@ -201,9 +51,9 @@ header p {
 
         <!--Contenido principal-->
         <main class="main-content">
-            <header>
+            <header><div class="eyebrow">Apuntes de clase / PMBOK 8</div>
                 <h1>Dashboard de Gestión de Proyectos</h1>
-                <p>Espacio de consulta de conceptos , herramientas y tecnicas</p>
+                <p>Conceptos, herramientas y técnicas de dirección de proyectos.</p>
             </header>
 
             <!--Seccion 1: Definiciones-->
@@ -310,5 +160,5 @@ header p {
             </section>
         <section id="Matriz" class="section-card"><h2>Matriz de poder e interés</h2><iframe title="Matriz de poder e interés" src="plantillamatrizpoderinteres.html" style="width:100%;height:900px;border:0" loading="lazy"></iframe></section>
         <section id="Principios" class="section-card"><h2>Los seis principios del PMBOK 8 · Caso Sanar+</h2><p>Proyecto ficticio: aplicación y portal de citas médicas, USD 180.000 y seis meses. Análisis del taller de clase.</p><div class="grid-container"><article class="grid-card"><h3>1. Adoptar una visión holística</h3><span class="tag">Mal aplicado</span><p><strong>Evidencia (párrafos 3 y 7):</strong> Móvil y Backend trabajaron separados; facturación, jurídica y TI no participaron. El rediseño tomó cinco semanas.</p><p><strong>Recomendación:</strong> Reunir a las áreas desde el inicio e identificar dependencias y riesgos.</p></article><article class="grid-card"><h3>2. Enfocarse en el valor</h3><span class="tag">Parcialmente</span><p><strong>Evidencia (párrafos 4 y 13):</strong> Las entrevistas a 25 pacientes y 8 recepcionistas orientaron el MVP; la inasistencia bajó del 30 % al 19 %, pero faltaron indicadores para las ocho sedes.</p><p><strong>Recomendación:</strong> Definir indicadores y un responsable del producto.</p></article><article class="grid-card"><h3>3. Integrar la calidad en los procesos y entregables</h3><span class="tag">Mal aplicado</span><p><strong>Evidencia (párrafos 8, 9 y 11):</strong> No hubo definición de terminado ni pruebas automatizadas; se recortaron pruebas y aparecieron 47 defectos.</p><p><strong>Recomendación:</strong> Automatizar pruebas, definir criterios y proteger las verificaciones esenciales.</p></article><article class="grid-card"><h3>4. Ser un líder responsable</h3><span class="tag">Parcialmente</span><p><strong>Evidencia (párrafos 5, 8 y 12):</strong> Se prometió una fecha sin estimaciones y se recortaron pruebas; después se reconoció la responsabilidad y se suspendió el piloto.</p><p><strong>Recomendación:</strong> Planificar con el equipo y evaluar riesgos antes de comprometer fechas.</p></article><article class="grid-card"><h3>5. Integrar la sostenibilidad</h3><span class="tag">Mal aplicado</span><p><strong>Evidencia (párrafos 9, 10 y 13):</strong> La nube costó 20 % menos, pero hubo jornadas largas, renuncias, escasa documentación y problemas de accesibilidad.</p><p><strong>Recomendación:</strong> Cuidar cargas laborales, accesibilidad, documentación y mantenimiento.</p></article><article class="grid-card"><h3>6. Construir una cultura empoderada</h3><span class="tag">Parcialmente</span><p><strong>Evidencia (párrafos 6 y 8):</strong> Móvil tenía autonomía; Backend centralizaba decisiones y reprendió una alerta de seguridad.</p><p><strong>Recomendación:</strong> Distribuir decisiones y permitir alertas sin represalias.</p></article></div><div class="glossary-item"><p class="glossary-term">Conclusiones del taller</p><p>El valor fue el principio mejor aplicado; la calidad fue el más crítico por los defectos y riesgos para pacientes. Una reunión inicial con todas las áreas habría mejorado visión holística, valor y calidad.</p></div><p><small>Fuente: Taller Principios del PMBOK8, caso Sanar+.</small></p></section><section id="Dominios" class="section-card"><h2>Siete dominios de desempeño</h2><p>Se gestionan en paralelo, no como fases consecutivas.</p><div class="grid-container"><article class="grid-card"><h3>1. Gobernanza</h3><p>Quién decide, cómo se escalan problemas y cómo se alinea el proyecto con la estrategia.</p><ol class="principles-list"><li>Definir el marco de gobernanza</li><li>Integrar la gestión del proyecto</li><li>Gestionar el conocimiento</li><li>Planificar adquisiciones y contratos</li><li>Efectuar y administrar adquisiciones</li></ol><p><strong>Herramientas:</strong> Matriz RACI, reglas de escalamiento, ADR, wiki, análisis hacer o comprar y SLA.</p></article><article class="grid-card"><h3>2. Alcance</h3><p>Qué se entrega, qué queda fuera y con qué calidad.</p><ol class="principles-list"><li>Planificar la gestión del alcance</li><li>Recopilar requisitos</li><li>Definir el alcance</li><li>Crear la EDT</li><li>Planificar la gestión de la calidad</li><li>Gestionar la calidad</li><li>Validar el alcance</li><li>Controlar el alcance</li></ol><p><strong>Herramientas:</strong> Entrevistas, backlog, EDT, criterios de aceptación, pipeline CI/CD y control de cambios.</p></article><article class="grid-card"><h3>3. Cronograma</h3><p>Cuándo se entrega cada parte y cómo se controla el avance.</p><ol class="principles-list"><li>Planificar la gestión del cronograma</li><li>Desarrollar el cronograma</li><li>Monitorear y controlar el cronograma</li></ol><p><strong>Herramientas:</strong> Gantt, ruta crítica, holgura, velocidad, burndown; intensificar, ejecución rápida o reducir alcance.</p></article><article class="grid-card"><h3>4. Finanzas</h3><p>Cuánto cuesta, cómo se financia y cómo se controla el gasto.</p><ol class="principles-list"><li>Planificar la gestión financiera</li><li>Estimar costos</li><li>Desarrollar el presupuesto</li><li>Monitorear y controlar las finanzas</li></ol><p><strong>Herramientas:</strong> Estimación análoga, paramétrica, ascendente y de tres valores; reservas y valor ganado.</p></article><article class="grid-card"><h3>5. Interesados</h3><p>Quiénes se ven afectados y cómo mantener su compromiso.</p><p><strong>Herramientas:</strong> Matriz de poder e interés integrada en este dashboard.</p></article><article class="grid-card"><h3>6. Recursos</h3><p>Equipo, materiales, herramientas e instalaciones que necesita el trabajo.</p></article><article class="grid-card"><h3>7. Riesgo</h3><p>Amenazas, oportunidades e incertidumbre que atraviesan los demás dominios.</p></article></div><h3 style="margin-top:20px">Ejemplos de cronograma y finanzas</h3><div class="grid-container"><article class="grid-card"><h3>Ruta crítica</h3><p>A → D → F → G = 3 + 6 + 2 + 1 = 12 semanas. La ruta alternativa dura 11 semanas; tiene una semana de holgura.</p></article><article class="grid-card"><h3>Velocidad ágil</h3><p>(15 + 17 + 19 + 17) / 4 = 17 puntos por sprint. Para 120 puntos se necesitan 8 sprints de dos semanas.</p></article><article class="grid-card"><h3>Presupuesto y reservas</h3><p>342 M COP de costo estimado + 34 M de contingencia = 376 M de línea base; más 19 M de gestión = 395 M de presupuesto.</p></article><article class="grid-card"><h3>Valor ganado</h3><p>PV = valor planificado; EV = valor ganado; AC = costo real; BAC = línea base total.</p><p>CPI = EV / AC; SPI = EV / PV; EAC = BAC / CPI.</p><p>Ejemplo: PV 188 M, EV 160 M, AC 200 M, BAC 376 M: CPI 0,80; SPI 0,85; EAC 470 M COP.</p></article></div><p><small>Fuentes: Dominios Gobernanza y Alcance; Cronograma y Finanzas en proyectos de software. Interesados, Recursos y Riesgo se presentan al nivel introductorio de estas diapositivas.</small></p></section></main>
-    </body>
+    <script>const links=[...document.querySelectorAll('.sidebar a')];function mark(){let current=links[0];for(const a of links){const s=document.querySelector(a.hash);if(s&&s.getBoundingClientRect().top<=100)current=a;}links.forEach(a=>{a.classList.toggle('active',a===current);if(a===current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}addEventListener('scroll',mark,{passive:true});mark();</script></body>
 </html> 
